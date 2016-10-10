@@ -50,6 +50,9 @@ print(NSStringFromCGSize(imageView.intrinsicContentSize)) // intrinsicContentSiz
 コンテンツの圧縮抵抗優先度という意味で、固有サイズより小さなサイズの制約が設定されたときに、サイズを決定するために利用される優先度。
 デフォルトでは高さ、幅ともに750が設定されている。
 
+### AutoresizingMask
+> TODO
+
 ## Pinパネル
 
 <img width="288" alt="ios-memo-autolayout-image1" src="https://cloud.githubusercontent.com/assets/6576679/19229448/8971a74c-8f08-11e6-8f8f-e513100546f5.png">
