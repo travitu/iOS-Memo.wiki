@@ -21,6 +21,20 @@ Written in Swift 3.0
     }
 ```
 
+## AutoLayout基本
+
+### Intrinsic Content Size
+UILabelやUIButton、UIImageViewはIntrinsic Content Size（固有の寸法）を持っている。
+コンテンツを省略せずに正しいレイアウトを保つことができる。
+UILabelやUIButtonはテキストの長さによってIntrinsic Content Sizeが変化する良い例である。
+また、下記のコードでIntrinsic Content SizeをCGSizeで取得できるため、コンテンツの大きさに合わせてオブジェクトのサイズも調整できる。
+
+```Swift
+let imageView = UIImageView(image: UIImage(named: "image"))
+print(NSStringFromCGSize(imageView.intrinsicContentSize)) // intrinsicContentSizeで元画像のサイズを取得
+```
+
+
 ## Pinパネル
 
 <img width="288" alt="ios-memo-autolayout-image1" src="https://cloud.githubusercontent.com/assets/6576679/19229448/8971a74c-8f08-11e6-8f8f-e513100546f5.png">
