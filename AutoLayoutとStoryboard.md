@@ -57,7 +57,19 @@ print(NSStringFromCGSize(imageView.intrinsicContentSize)) // intrinsicContentSiz
 ### AutoresizingMask
 > TODO
 
-### Size 
+### Size Class
+サイズクラスは画面の高さと幅をを抽象的に表す。これはiOS8から導入されたトレイトコレクションと呼ばれる抽象的な画面情報を持つオブジェクトに含まれる値の１つである。画面の縦幅及び横幅は、小さいサイズを表すCompact、通常のサイズを表すRegularに分類される。端末によっては、回転することで画面のある一辺のサイズクラスが変わる場合がある。
+
+|端末|向き|高さ|幅|
+|:--|--:|:--:|:--:|
+|iPad|縦|Regular|Regular|
+|iPad|横|Regular|Regular|
+|iPhone 6(s) Plus|縦|Regular|Compact|
+|iPhone 6(s) Plus|横|Compact|Regular|
+|iPhone|縦|Regular|Compact|
+|iPhone|横|Compact|Compact|
+
+この定義は端末の画面（スクリーン）に対する定義である。iPadでスプリットビューで表示されるときは、ウィンドウの大きさによってサイズクラスが変化する。スクリーン幅自体はRegularでも、ウィンドウ幅がCompactになることがある。ウィンドウ幅が実際の表示領域であり、スクリーンはあくまで最大の表示領域である。
 
 ## Pinパネル
 
