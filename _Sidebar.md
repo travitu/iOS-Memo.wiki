@@ -1,5 +1,5 @@
 ### Tips
-* [起動時のStoryboardをコードで変更する](URL "https://github.com/travitu/iOS-Memo/wiki/AutoLayout%E3%81%A8Storyboard#%E8%B5%B7%E5%8B%95%E6%99%82%E3%81%AB%E5%88%A9%E7%94%A8%E3%81%95%E3%82%8C%E3%82%8Bstoryboard%E3%82%92%E3%82%B3%E3%83%BC%E3%83%89%E3%81%A7%E5%A4%89%E6%9B%B4%E3%81%99%E3%82%8B")
+* [起動時のStoryboardをコードで変更する](https://github.com/travitu/iOS-Memo/wiki/AutoLayout%E3%81%A8Storyboard#%E8%B5%B7%E5%8B%95%E6%99%82%E3%81%AB%E5%88%A9%E7%94%A8%E3%81%95%E3%82%8C%E3%82%8Bstoryboard%E3%82%92%E3%82%B3%E3%83%BC%E3%83%89%E3%81%A7%E5%A4%89%E6%9B%B4%E3%81%99%E3%82%8B)
 
 ### AutoLayout基本
 * [NSLayoutConstraint](NSLayoutConstraint)
