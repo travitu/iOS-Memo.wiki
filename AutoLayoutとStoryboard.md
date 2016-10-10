@@ -24,8 +24,10 @@ Written in Swift 3.0
 ## AutoLayout基本
 
 ### Intrinsic Content Size
-UILabelやUIButton、UIImageViewはIntrinsic Content Size（固有の寸法）を持っている。
-コンテンツを省略せずに正しいレイアウトを保つことができる。
+UILabelやUIButton、UIImageViewはIntrinsic Content Size（固有のサイズ）を持っている。
+コンテンツを省略せずに正しいレイアウトを保つことができる。そのコンテンツを圧縮する、切り出すことなく表示するために必要な最小サイズのこと。
+例えばボタンなら、タイトルとなる文字列が短くなったり長くなったりするのに合わせて、固有サイズが変わる。
+これは、サイズに関するその他の制約が存在しない、または優先度が低い場合に有効となる。
 UILabelやUIButtonはテキストの長さによってIntrinsic Content Sizeが変化する良い例である。
 また、下記のコードでIntrinsic Content SizeをCGSizeで取得できるため、コンテンツの大きさに合わせてオブジェクトのサイズも調整できる。
 
@@ -34,6 +36,19 @@ let imageView = UIImageView(image: UIImage(named: "image"))
 print(NSStringFromCGSize(imageView.intrinsicContentSize)) // intrinsicContentSizeで元画像のサイズを取得
 ```
 
+### Content Hugging Prioriry / Content Compression Resistance Priority
+
+<img width="249" alt="ios-memo-autolayout-image3" src="https://cloud.githubusercontent.com/assets/6576679/19235958/b63e490c-8f2f-11e6-8834-1c49065c2c7c.png">
+
+`Content Hugging Prioriry`と`Content Compression Resistance Priority`は制約の一種で、それぞれ「大きくなりにくさ」と「小さくなりにくさ」を定義している。これは、縦方向横方向それぞれ指定することができ、通常の優先度のように振る舞う。
+
+#### Content Hugging Prioriry
+コンテンツに沿う優先度という意味で、固有サイズより大きなサイズの制約が設定されたときに、サイズを決定するために利用される優先度。
+デフォルトではUILabelの場合は高さ、幅ともに251、UIButtonやUIImageViewは250が設定されている。つまり、制約の優先度(Priority)を意図的に低く指定しない限りは、コンテンツの大小に関わらず制約の方が優先されることになる。ただし、NSLayoutConstraintの優先度と同じ値の場合は、NSLayoutConstraintの制約が優先されるので注意が必要。
+
+#### Content Compression Resistance Priority
+コンテンツの圧縮抵抗優先度という意味で、固有サイズより小さなサイズの制約が設定されたときに、サイズを決定するために利用される優先度。
+デフォルトでは高さ、幅ともに750が設定されている。
 
 ## Pinパネル
 
