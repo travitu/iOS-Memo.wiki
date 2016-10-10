@@ -23,6 +23,10 @@ Written in Swift 3.0
 
 ## AutoLayout基本
 
+### NSLayoutConstraint
+制約を設定するためのクラス
+
+
 ### Intrinsic Content Size
 UILabelやUIButton、UIImageViewはIntrinsic Content Size（固有のサイズ）を持っている。
 コンテンツを省略せずに正しいレイアウトを保つことができる。そのコンテンツを圧縮する、切り出すことなく表示するために必要な最小サイズのこと。
@@ -52,6 +56,8 @@ print(NSStringFromCGSize(imageView.intrinsicContentSize)) // intrinsicContentSiz
 
 ### AutoresizingMask
 > TODO
+
+### Size 
 
 ## Pinパネル
 
