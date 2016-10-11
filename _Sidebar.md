@@ -10,3 +10,4 @@
 * [Pinパネル](https://github.com/travitu/iOS-Memo/wiki/AutoLayout%E3%81%A8Storyboard#pin%E3%83%91%E3%83%8D%E3%83%AB)
 
 ### UITraitCollection
+* [UITraitCollection](https://github.com/travitu/iOS-Memo/wiki/UITraitCollection)
